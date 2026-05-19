@@ -1,0 +1,27 @@
+<style>
+    ul {
+        list-style : none;
+
+    }
+    li {
+        display : inline-block;
+        width : 100px;
+    }
+    li:nth-child(even) {
+        background-color: gray
+    }
+</style>
+<script>
+    let menu = "홈으로, 나의 소개, 나의 전공, 질문과 답";
+    let m = menu.split(",");
+
+    document.write("<ul>");
+
+        
+    for (let x of m) {
+        document.write("<li>");
+        document.write(x+"<br>");
+        document.write("</li>");
+
+    }
+</script>
